@@ -1,5 +1,3 @@
-## Shortcodes
-
 ### `[b2_link]`
 
 Returns a hyperlink of the specified object/file (or error string if bucket/file do not exist).
