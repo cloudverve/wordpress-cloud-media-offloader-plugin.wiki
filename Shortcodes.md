@@ -6,8 +6,9 @@ Returns a hyperlink of the specified object/file (or error string if bucket/file
 
 #### Parameters
 
-- `bucket`: The name of the B2 bucket (optional; defaults to selected bucket in plugin settings)
-- `object`: The relative path to the file within the bucket
+- `bucket` (string): The name of the B2 bucket (optional; defaults to selected bucket in plugin settings)
+- `object` (string): The relative path to the file within the bucket
+- `silent` (bool): Whether or not to output errors if bucket or object does not exist. Default: false
 
 #### Usage Examples
 
